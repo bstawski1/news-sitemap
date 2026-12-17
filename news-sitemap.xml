@@ -1,6 +1,28 @@
 <?xml version="1.0" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://wf-origin.dailydrop.com/pages/the-newest-card-in-my-wallet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:36:16Z</news:publication_date>
+      <news:title>The newest card in my wallet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://wf-origin.dailydrop.com/pages/the-ultimate-guide-to-world-of-hyatt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:03:45Z</news:publication_date>
+      <news:title>The Ultimate Guide to World of Hyatt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://wf-origin.dailydrop.com/pages/bilt-rewards-guide</loc>
     <news:news>
       <news:publication>
@@ -64,17 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T22:20:46Z</news:publication_date>
       <news:title>Maximize Your Miles with Online Shopping Portals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/the-ultimate-guide-to-world-of-hyatt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:20:43Z</news:publication_date>
-      <news:title>The Ultimate Guide to World of Hyatt</news:title>
     </news:news>
   </url>
   <url>
@@ -240,17 +251,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T22:10:43Z</news:publication_date>
       <news:title>Ultimate Guide to Centurion Lounges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/how-to-earn-unlimited-free-flights-with-the-southwest-companion-pass</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:58:12Z</news:publication_date>
-      <news:title>How to Earn Unlimited Free Flights with the Southwest Companion Pass</news:title>
     </news:news>
   </url>
 </urlset>
