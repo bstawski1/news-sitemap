@@ -1,6 +1,28 @@
 <?xml version="1.0" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://wf-origin.dailydrop.com/pages/bilt-rewards-guide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:05:45Z</news:publication_date>
+      <news:title>Complete Guide to Bilt Rewards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://wf-origin.dailydrop.com/pages/daily-drop-s-guide-to-united-mileageplus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:25:16Z</news:publication_date>
+      <news:title>Ultimate Guide to United MileagePlus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://wf-origin.dailydrop.com/pages/amex-membership-rewards</loc>
     <news:news>
       <news:publication>
@@ -40,30 +62,8 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:20:45Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:20:46Z</news:publication_date>
       <news:title>Maximize Your Miles with Online Shopping Portals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/daily-drop-s-guide-to-united-mileageplus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:20:43Z</news:publication_date>
-      <news:title>Ultimate Guide to United MileagePlus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/the-ultimate-guide-to-hilton-honors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:20:43Z</news:publication_date>
-      <news:title>Complete Guide to Hilton Honors</news:title>
     </news:news>
   </url>
   <url>
@@ -75,6 +75,17 @@
       </news:publication>
       <news:publication_date>2026-12-16T22:20:43Z</news:publication_date>
       <news:title>The Ultimate Guide to World of Hyatt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://wf-origin.dailydrop.com/pages/the-ultimate-guide-to-hilton-honors</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:20:43Z</news:publication_date>
+      <news:title>Complete Guide to Hilton Honors</news:title>
     </news:news>
   </url>
   <url>
@@ -122,17 +133,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://wf-origin.dailydrop.com/pages/is-the-amex-platinum-card-worth-the-annual-fee</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:20:36Z</news:publication_date>
-      <news:title>Is the American Express Platinum Card® worth the annual fee?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://wf-origin.dailydrop.com/pages/miles-points-101-nate-s-points-earning-philosophy</loc>
     <news:news>
       <news:publication>
@@ -144,13 +144,24 @@
     </news:news>
   </url>
   <url>
+    <loc>https://wf-origin.dailydrop.com/pages/is-the-amex-platinum-card-worth-the-annual-fee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:20:36Z</news:publication_date>
+      <news:title>Is the American Express Platinum Card® worth the annual fee?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://wf-origin.dailydrop.com/pages/southwest-rapid-rewards</loc>
     <news:news>
       <news:publication>
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:20:33Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:20:34Z</news:publication_date>
       <news:title>Complete Guide to Southwest Rapid Rewards</news:title>
     </news:news>
   </url>
@@ -183,7 +194,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:12:34Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:12:35Z</news:publication_date>
       <news:title>Daily Drop's Guide to Global Entry</news:title>
     </news:news>
   </url>
@@ -194,7 +205,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:12:11Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:12:12Z</news:publication_date>
       <news:title>Daily Drop's Guide to Virgin Atlantic Flying Club</news:title>
     </news:news>
   </url>
@@ -205,7 +216,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:11:37Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:11:38Z</news:publication_date>
       <news:title>Ultimate Guide to Priority Pass</news:title>
     </news:news>
   </url>
@@ -216,7 +227,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:11:13Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:11:14Z</news:publication_date>
       <news:title>Daily Drop's Guide to American Airlines AAdvantage</news:title>
     </news:news>
   </url>
@@ -227,7 +238,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T22:10:42Z</news:publication_date>
+      <news:publication_date>2026-12-16T22:10:43Z</news:publication_date>
       <news:title>Ultimate Guide to Centurion Lounges</news:title>
     </news:news>
   </url>
@@ -240,39 +251,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:58:12Z</news:publication_date>
       <news:title>How to Earn Unlimited Free Flights with the Southwest Companion Pass</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/southwest-card-changes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:43:08Z</news:publication_date>
-      <news:title>Major Southwest Card Changes: New Perks, Earning Rates, Annual Fees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/7-reasons-why-the-southwest-rapid-rewards-r-plus-credit-card-is-best-for-retirees</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:42:41Z</news:publication_date>
-      <news:title>7 Reasons Why the Southwest Rapid Rewards® Plus Credit Card is Best for Retirees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://wf-origin.dailydrop.com/pages/6-reasons-why-you-need-the-southwest-rapid-rewards-r-plus-credit-card</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Daily Drop</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:42:35Z</news:publication_date>
-      <news:title>6 Reasons Why You Need the Southwest Rapid Rewards® Plus Credit Card</news:title>
     </news:news>
   </url>
 </urlset>
