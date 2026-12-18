@@ -7,8 +7,19 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T22:36:16Z</news:publication_date>
+      <news:publication_date>2026-12-18T15:36:30Z</news:publication_date>
       <news:title>The newest card in my wallet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://wf-origin.dailydrop.com/pages/6-reasons-why-you-need-the-southwest-rapid-rewards-r-plus-credit-card</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Daily Drop</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:01:19Z</news:publication_date>
+      <news:title>6 Reasons Why You Need the Southwest Rapid Rewards® Plus Credit Card</news:title>
     </news:news>
   </url>
   <url>
@@ -18,7 +29,7 @@
         <news:name>Daily Drop</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T22:03:45Z</news:publication_date>
+      <news:publication_date>2026-12-17T22:24:53Z</news:publication_date>
       <news:title>The Ultimate Guide to World of Hyatt</news:title>
     </news:news>
   </url>
